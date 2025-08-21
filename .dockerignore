@@ -1,0 +1,25 @@
+# --- Môi trường ảo ---
+venv
+.venv
+
+# --- Git ---
+.git
+.gitignore
+
+# --- Docker ---
+.dockerignore
+
+# --- Cache của Python ---
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# --- Cache và file tạm của IDE/Hệ điều hành ---
+.idea
+.vscode
+*.swp
+.DS_Store
+
+# --- File cấu hình local (nếu có) ---
+.env
