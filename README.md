@@ -26,8 +26,8 @@ A simple, fast, and robust URL shortener service built with FastAPI and PostgreS
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
-    cd api
+    git clone https://github.com/quochuy-24/FastAPI-URL-shorten-API.git
+    cd FastAPI-URL-shorten-API
     ```
 
 2.  **Run the application stack:**
